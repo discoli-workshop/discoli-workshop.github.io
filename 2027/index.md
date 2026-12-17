@@ -38,10 +38,14 @@ The topics of interest include (but are not limited to) the following:
 
 ### Important Dates
 
-- **Abstract:** TBD
-- **Paper Submission Deadline:** TBD
-- Acceptance Notification: TBD
-- Camera Ready Deadline: TBD
+<!-- Constraint from DCOSS-IoT 2027: camera-ready files of workshop papers must be uploaded to IEEE by May 21, 2027 (firm). -->
+
+<!-- FOR MAIN CONF Acceptance Notification: March 28, 2027 -->
+
+- **Abstract:** no deadline (please provide as soon as possible)
+- **Paper Submission Deadline:** April 23, 2027
+- Acceptance Notification: May 7, 2027
+- Camera Ready Deadline: May 14, 2027
 - **Workshop date:** one half or full day between June 21-23, 2027 (TBD)
 
 All times are intended in **Anywhere on Earth (AoE)** timezone.
